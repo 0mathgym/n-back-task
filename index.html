@@ -551,7 +551,7 @@ function newGame(opt){
   $('pause').hidden=live;
   $('home').textContent=live?'방에서 나가기':'처음으로';
   $('c-title').textContent=live?'방에서 나갈까요?':'처음 화면으로 돌아갈까요?';
-  $('c-desc').textContent=live?'나가면 이번 게임에서 빠지고, 지금까지의 점수는 순위에 반영되지 않습니다. 게임은 멈추지 않고 계속 진행됩니다.':'지금까지 진행한 게임은 저장되지 않고 점수도 기록되지 않습니다. 게임은 잠시 멈춰 있습니다.';
+  $('c-desc').textContent=live?'나가면 이번 판은 여기서 끝나고 다시 들어올 수 없어요. 순위표에는 지금까지의 점수가 '연결 끊김'으로 남습니다. 다른 친구들의 게임은 멈추지 않습니다.':'지금까지 진행한 게임은 저장되지 않고 점수도 기록되지 않습니다. 게임은 잠시 멈춰 있습니다.';
   $('confirm-yes').textContent=live?'방에서 나가기':'처음으로 돌아가기';
   $('stage').className='stage';
   showScreen('play');
